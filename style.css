@@ -478,3 +478,55 @@ footer {
     }
 
 }
+.notes-page {
+    padding: 40px;
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+.notes-page h1 {
+    font-size: 32px;
+    color: #222;
+}
+
+.notes-container {
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+.notes-container input,
+.notes-container textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.notes-container textarea {
+    height: 180px;
+    resize: vertical;
+}
+
+.notes-container button {
+    padding: 12px 25px;
+    background: #2383e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.note-card {
+    background: #f7f7f5;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.note-card button {
+    margin: 8px 5px 0 0;
+    padding: 7px 12px;
+    cursor: pointer;
+}
